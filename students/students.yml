@@ -64,3 +64,9 @@ students:
     display_name: Amina tafida
     status: active
     source: Legacy README roster.
+  - student_id: GI-GH-014
+    github_username: GidadoTech
+    display_name: HARUNA BASHIR KUNA
+    status: active
+    source: Legacy README roster.
+  
